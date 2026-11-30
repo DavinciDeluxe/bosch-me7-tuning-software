@@ -10,15 +10,15 @@
 
 | Brand | Bosch ME7 Variants | Supported ECU Identifiers |
 | :--- | :---: | :--- |
+| **PORSCHE** | 13 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
 | **AUDI** | 12 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
-| **PORSCHE** | 12 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
+| **BENTLEY** | 12 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
+| **CUPRA** | 12 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
+| **LAMBORGHINI** | 12 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
+| **SEAT** | 12 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
+| **SKODA** | 12 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
+| **VOLKSWAGEN** | 12 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
 | **ALFA ROMEO** | 11 | `ME7`, `ME7.1-ME7.1.1`, `ME7.3`, `ME7.3.1`, `ME7.3.2`, `ME7.4.5`, `ME7.5`, `ME7.6` … |
-| **BENTLEY** | 11 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
-| **CUPRA** | 11 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
-| **LAMBORGHINI** | 11 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
-| **SEAT** | 11 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
-| **SKODA** | 11 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
-| **VOLKSWAGEN** | 11 | `ME7`, `ME7.1-ME7.1.1`, `ME7.1.5`, `ME7.2`, `ME7.3.2`, `ME7.5`, `ME7.5.10`, `ME7.5.20` … |
 | **PEUGEOT** | 10 | `ME7`, `ME7.4.4`, `ME7.4.5`, `ME7.4.6`, `ME7.4.7`, `ME7.4.X`, `ME7.5`, `ME7.9.5` … |
 | **FIAT** | 10 | `ME7`, `ME7.3`, `ME7.3.1`, `ME7.3.2`, `ME7.4.5`, `ME7.6`, `ME7.6.2`, `ME7.9` … |
 | **CITROËN** | 9 | `ME7`, `ME7.4.4`, `ME7.4.5`, `ME7.4.6`, `ME7.4.7`, `ME7.4.X`, `ME7.5`, `ME7.9.5` … |
@@ -35,11 +35,11 @@
 | **FERRARI** | 4 | `ME7.1.1`, `ME7.3`, `ME7.3.1`, `ME7.3.2` |
 | **SMART** | 4 | `ME7.1.1`, `ME7.5`, `ME7.7`, `ME7.7.0` |
 | **VOLVO** | 4 | `ME7`, `ME7.0`, `ME7.0.1`, `ME7.1-ME7.1.1` |
+| **HAVAL** | 2 | `ME7`, `ME7.8.8` |
 | **CHERY** | 2 | `ME7.8`, `ME7.9.7` |
 | **MERCEDES-BENZ** | 2 | `ME7.1.1`, `ME7.5` |
 | **HYUNDAI** | 2 | `ME7.5`, `ME7.9.8` |
 | **MASERATI** | 2 | `ME7.1.3`, `ME7.3.2` |
-| **MAYBACH** | 2 | `ME7.1.1`, `ME7.5` |
 
 👉 **[Open the full Bosch ME7 guide & test your file free at https://www.davincideluxe.fr/bosch-me7-tuning-software →](https://www.davincideluxe.fr/bosch-me7-tuning-software)**
 
