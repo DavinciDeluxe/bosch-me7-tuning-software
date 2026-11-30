@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/bosch-me7-tuning-software",
     "https://www.aesoftech.eu/bosch-me7-tuning-software"
   ],
-  "matched_variants_count": 234,
+  "matched_variants_count": 243,
   "brands": {
     "PEUGEOT": [
       "ME7",
@@ -93,6 +93,7 @@
       "ME7.5",
       "ME7.5.10",
       "ME7.5.20",
+      "ME7.5.5",
       "ME7.8",
       "ME7.8.2",
       "ME7HK"
@@ -124,6 +125,13 @@
       "ME7.8.8"
     ],
     "GREAT WALL": [
+      "ME7.8.8"
+    ],
+    "GWM": [
+      "ME7.8.8"
+    ],
+    "HAVAL": [
+      "ME7",
       "ME7.8.8"
     ],
     "CHERY": [
@@ -159,6 +167,7 @@
       "ME7.5",
       "ME7.5.10",
       "ME7.5.20",
+      "ME7.5.5",
       "ME7.8",
       "ME7.8.2",
       "ME7HK"
@@ -228,9 +237,6 @@
       "ME7.5",
       "ME7.9.8"
     ],
-    "HAVAL": [
-      "ME7"
-    ],
     "JAC": [
       "ME7.8"
     ],
@@ -243,6 +249,7 @@
       "ME7.5",
       "ME7.5.10",
       "ME7.5.20",
+      "ME7.5.5",
       "ME7.8",
       "ME7.8.2",
       "ME7HK"
@@ -273,6 +280,7 @@
       "ME7.5",
       "ME7.5.10",
       "ME7.5.20",
+      "ME7.5.5",
       "ME7.8",
       "ME7.8.10",
       "ME7.8.2",
@@ -290,6 +298,7 @@
       "ME7.5",
       "ME7.5.10",
       "ME7.5.20",
+      "ME7.5.5",
       "ME7.8",
       "ME7.8.2",
       "ME7HK"
@@ -303,6 +312,7 @@
       "ME7.5",
       "ME7.5.10",
       "ME7.5.20",
+      "ME7.5.5",
       "ME7.8",
       "ME7.8.2",
       "ME7HK"
@@ -320,6 +330,7 @@
       "ME7.5",
       "ME7.5.10",
       "ME7.5.20",
+      "ME7.5.5",
       "ME7.8",
       "ME7.8.2",
       "ME7HK"
